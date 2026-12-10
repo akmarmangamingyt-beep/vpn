@@ -1,0 +1,6 @@
+{
+  "name": "Veil VPN",
+  "description": "Fast, simple VPN with one-tap encrypted tunnels, IP masking, DNS/IPv6 leak protection, and zero-log privacy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
